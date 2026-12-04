@@ -1,0 +1,20 @@
+{
+  "name": "pylink_square",
+  "package": "pylink-square",
+  "version": "1.0.0",
+  "title": "مكتبة pylink_square — مكتبة pylink للغة APL للغة APL",
+  "description": "مكتبة pylink للغة APL. كلمات عربية للغة APL تلف حزمة pylink.",
+  "entry": "pylink_square_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylink-square"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylink_square"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylink_square"
+}
